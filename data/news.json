@@ -8,6 +8,14 @@
     "url": "gallery.html?id=TKM-0098"
   },
   {
+    "id": "LFE-0034",
+    "date": "2026-11-27",
+    "section": "Diary",
+    "title": "即使總是不從人願，我仍然許下了願望。",
+    "text": "更新",
+    "url": "diary-entry.html?id=LFE-0034"
+  },
+  {
     "id": "TKM-0097",
     "date": "2026-11-26",
     "section": "Gallery",
@@ -30,13 +38,5 @@
     "title": "",
     "text": "カラーイラスト更新",
     "url": "gallery.html?id=TKM-0095"
-  },
-  {
-    "id": "TKM-0094",
-    "date": "2026-11-12",
-    "section": "Gallery",
-    "title": "",
-    "text": "落書き更新",
-    "url": "gallery.html?id=TKM-0094"
   }
 ]
