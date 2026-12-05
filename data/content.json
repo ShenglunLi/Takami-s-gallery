@@ -135,6 +135,17 @@
     "order": 8
   },
   {
+    "id": "TKM-0099",
+    "type": "single",
+    "title": "木陰隠れ",
+    "desc": "",
+    "date": "2026-12-05",
+    "cover": "C-20261205-P.jpg",
+    "img": "C-20261205-P.jpg",
+    "category": "落書き",
+    "order": 9999
+  },
+  {
     "id": "TKM-0098",
     "type": "single",
     "title": "",
