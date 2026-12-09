@@ -1,5 +1,13 @@
 [
   {
+    "id": "TKM-0100",
+    "date": "2026-12-09",
+    "section": "Gallery",
+    "title": "あなたは一瞬で消えてしまう流星。",
+    "text": "落書き更新",
+    "url": "gallery.html?id=TKM-0100"
+  },
+  {
     "id": "TKM-0099",
     "date": "2026-12-05",
     "section": "Gallery",
@@ -30,13 +38,5 @@
     "title": "冬藏",
     "text": "カラーイラスト更新",
     "url": "gallery.html?id=TKM-0097"
-  },
-  {
-    "id": "TKM-0096",
-    "date": "2026-11-22",
-    "section": "Gallery",
-    "title": "",
-    "text": "落書き更新",
-    "url": "gallery.html?id=TKM-0096"
   }
 ]
