@@ -1,5 +1,13 @@
 [
   {
+    "id": "TKM-0101",
+    "date": "2026-12-12",
+    "section": "Gallery",
+    "title": "小酌暖心",
+    "text": "落書き更新",
+    "url": "gallery.html?id=TKM-0101"
+  },
+  {
     "id": "TKM-0100",
     "date": "2026-12-09",
     "section": "Gallery",
@@ -30,13 +38,5 @@
     "title": "即使總是不從人願，我仍然許下了願望。",
     "text": "更新",
     "url": "diary-entry.html?id=LFE-0034"
-  },
-  {
-    "id": "TKM-0097",
-    "date": "2026-11-26",
-    "section": "Gallery",
-    "title": "冬藏",
-    "text": "カラーイラスト更新",
-    "url": "gallery.html?id=TKM-0097"
   }
 ]

@@ -135,6 +135,17 @@
     "order": 8
   },
   {
+    "id": "TKM-0101",
+    "type": "single",
+    "title": "小酌暖心",
+    "desc": "",
+    "date": "2026-12-12",
+    "cover": "C-20261212-P.jpg",
+    "img": "C-20261212-P.jpg",
+    "category": "落書き",
+    "order": 9999
+  },
+  {
     "id": "TKM-0100",
     "type": "single",
     "title": "あなたは一瞬で消えてしまう流星。",
