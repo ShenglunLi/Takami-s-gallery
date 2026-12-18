@@ -1,5 +1,13 @@
 [
   {
+    "id": "TKM-0103",
+    "date": "2026-12-18",
+    "section": "Gallery",
+    "title": "",
+    "text": "落書き更新",
+    "url": "gallery.html?id=TKM-0103"
+  },
+  {
     "id": "TKM-0102",
     "date": "2026-12-13",
     "section": "Gallery",
@@ -30,13 +38,5 @@
     "title": "木陰隠れ",
     "text": "落書き更新",
     "url": "gallery.html?id=TKM-0099"
-  },
-  {
-    "id": "TKM-0098",
-    "date": "2026-12-03",
-    "section": "Gallery",
-    "title": "",
-    "text": "落書き更新",
-    "url": "gallery.html?id=TKM-0098"
   }
 ]
