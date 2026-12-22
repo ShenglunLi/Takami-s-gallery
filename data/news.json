@@ -1,5 +1,13 @@
 [
   {
+    "id": "LFE-0036",
+    "date": "2026-12-22",
+    "section": "Diary",
+    "title": "冬至圓仔呷落加一歲",
+    "text": "更新",
+    "url": "diary-entry.html?id=LFE-0036"
+  },
+  {
     "id": "TKM-0103",
     "date": "2026-12-18",
     "section": "Gallery",
@@ -30,13 +38,5 @@
     "title": "あなたは一瞬で消えてしまう流星。",
     "text": "落書き更新",
     "url": "gallery.html?id=TKM-0100"
-  },
-  {
-    "id": "TKM-0099",
-    "date": "2026-12-05",
-    "section": "Gallery",
-    "title": "木陰隠れ",
-    "text": "落書き更新",
-    "url": "gallery.html?id=TKM-0099"
   }
 ]
