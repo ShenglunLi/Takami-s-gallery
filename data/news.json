@@ -1,5 +1,13 @@
 [
   {
+    "id": "LFE-0037",
+    "date": "2026-12-24",
+    "section": "Diary",
+    "title": "メリクリ—",
+    "text": "更新",
+    "url": "diary-entry.html?id=LFE-0037"
+  },
+  {
     "id": "LFE-0036",
     "date": "2026-12-22",
     "section": "Diary",
@@ -30,13 +38,5 @@
     "title": "小酌暖心",
     "text": "落書き更新",
     "url": "gallery.html?id=TKM-0101"
-  },
-  {
-    "id": "TKM-0100",
-    "date": "2026-12-09",
-    "section": "Gallery",
-    "title": "あなたは一瞬で消えてしまう流星。",
-    "text": "落書き更新",
-    "url": "gallery.html?id=TKM-0100"
   }
 ]
