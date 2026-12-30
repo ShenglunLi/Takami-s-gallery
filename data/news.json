@@ -1,5 +1,13 @@
 [
   {
+    "id": "LFE-0038",
+    "date": "2026-12-25",
+    "section": "Diary",
+    "title": "不想開電腦的夜晚就拿起了本子塗鴉。",
+    "text": "更新",
+    "url": "diary-entry.html?id=LFE-0038"
+  },
+  {
     "id": "LFE-0037",
     "date": "2026-12-24",
     "section": "Diary",
@@ -30,13 +38,5 @@
     "title": "翩翩",
     "text": "落書き更新",
     "url": "gallery.html?id=TKM-0102"
-  },
-  {
-    "id": "TKM-0101",
-    "date": "2026-12-12",
-    "section": "Gallery",
-    "title": "小酌暖心",
-    "text": "落書き更新",
-    "url": "gallery.html?id=TKM-0101"
   }
 ]
