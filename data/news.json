@@ -1,5 +1,13 @@
 [
   {
+    "id": "TKM-0104",
+    "date": "2026-12-30",
+    "section": "Gallery",
+    "title": "帰る場所",
+    "text": "カラーイラスト更新",
+    "url": "gallery.html?id=TKM-0104"
+  },
+  {
     "id": "LFE-0038",
     "date": "2026-12-25",
     "section": "Diary",
@@ -30,13 +38,5 @@
     "title": "",
     "text": "落書き更新",
     "url": "gallery.html?id=TKM-0103"
-  },
-  {
-    "id": "TKM-0102",
-    "date": "2026-12-13",
-    "section": "Gallery",
-    "title": "翩翩",
-    "text": "落書き更新",
-    "url": "gallery.html?id=TKM-0102"
   }
 ]

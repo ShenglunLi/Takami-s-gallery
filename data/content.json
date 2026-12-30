@@ -135,6 +135,17 @@
     "order": 8
   },
   {
+    "id": "TKM-0104",
+    "type": "single",
+    "title": "帰る場所",
+    "desc": "「帰ってきたのに、どうしてまだ外に立っているの？」",
+    "date": "2026-12-30",
+    "cover": "A-20261230-P.jpg",
+    "img": "A-20261230-P.jpg",
+    "category": "カラーイラスト",
+    "order": 9999
+  },
+  {
     "id": "TKM-0103",
     "type": "series",
     "title": "",
