@@ -8,6 +8,14 @@
     "url": "gallery.html?id=TKM-0105"
   },
   {
+    "id": "LFE-0039",
+    "date": "2027-01-01",
+    "section": "Diary",
+    "title": "あけおめ—",
+    "text": "更新",
+    "url": "diary-entry.html?id=LFE-0039"
+  },
+  {
     "id": "TKM-0104",
     "date": "2026-12-30",
     "section": "Gallery",
@@ -30,13 +38,5 @@
     "title": "メリクリ—",
     "text": "更新",
     "url": "diary-entry.html?id=LFE-0037"
-  },
-  {
-    "id": "LFE-0036",
-    "date": "2026-12-22",
-    "section": "Diary",
-    "title": "冬至圓仔呷落加一歲",
-    "text": "更新",
-    "url": "diary-entry.html?id=LFE-0036"
   }
 ]
